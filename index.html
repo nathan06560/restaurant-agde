@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chez Lucullus — Bistronomie méditerranéenne à Agde</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <span>Restaurant</span>
+      <strong>LUCULLUS</strong>
+      <small>Bistronomie méditerranéenne</small>
+      <em>Agde</em>
+    </div>
+
+    <nav class="nav">
+      <a href="#accueil">Accueil</a>
+      <a href="#histoire">Notre histoire</a>
+      <a href="#carte">La carte</a>
+      <a href="#reservation">Réservation</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="tel:0617126560" class="header-btn">Réserver une table</a>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="accueil" class="hero">
+      <div class="hero-content">
+        <span class="hero-label">Bistronomie méditerranéenne · Agde</span>
+        <h1>Bienvenue<br>chez <em>Lucullus</em></h1>
+        <p>Au bord de l'eau, entre tradition et convivialité. Une cuisine sincère, des produits de saison, l'esprit méditerranéen dans chaque assiette.</p>
+        <div class="hero-ctas">
+          <a href="#carte" class="btn">Découvrir la carte</a>
+          <a href="#reservation" class="btn btn-outline">Réserver une table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <div class="stats-bar">
+      <div class="stat-item">
+        <div class="stat-number">2</div>
+        <div class="stat-label">Services par jour</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Produits de Francais</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">3</div>
+        <div class="stat-label">Menus proposés</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">∞</div>
+        <div class="stat-label">Générosité</div>
+      </div>
+    </div>
+
+    <!-- HISTOIRE -->
+    <section id="histoire" class="story">
+      <div class="story-text">
+        <p class="section-label">Notre histoire</p>
+        <h2>Pourquoi<br>Lucullus ?</h2>
+        <p>
+          Lucullus était un général romain célèbre pour son art de recevoir et ses grandes tablées généreuses. Aujourd'hui, un repas lucullien évoque un moment gourmand, chaleureux et inoubliable.
+        </p>
+        <p>
+          Chez Lucullus, le chef Jérôme reprend cet esprit avec une cuisine méditerranéenne sincère — des produits de saison, une ambiance authentique, et l'envie de partager.
+        </p>
+      </div>
+
+      <div class="story-image">
+        <img src="images/plat-poisson.jpg" alt="Plat méditerranéen chez Lucullus">
+      </div>
+    </section>
+
+    <!-- CARTE -->
+    <section id="carte" class="menu-section">
+      <p class="section-label">La carte</p>
+      <h2>Nos menus</h2>
+      <p class="menu-intro">
+        Une cuisine bistronomique méditerranéenne, généreuse et de saison.
+      </p>
+
+      <div class="menu-preview-grid">
+
+        <!-- Formule Midi -->
+        <article class="menu-preview-card">
+          <img src="images/formule-midi.jpg" alt="Formule midi Chez Lucullus">
+          <div class="menu-preview-content">
+            <h3>Formule Midi</h3>
+            <span class="menu-price">19,90€</span>
+            <p>Entrée + plat ou plat + dessert</p>
+            <button class="menu-toggle">Découvrir</button>
+
+            <div class="menu-details">
+              <h4>Au choix</h4>
+              <ul>
+                <li>Entrée + plat</li>
+                <li>Plat + dessert</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Menu Lucullus (featured) -->
+        <article class="menu-preview-card featured">
+          <div class="featured-badge">Notre signature</div>
+          <img src="images/menu-lucullus.jpg" alt="Menu Lucullus">
+          <div class="menu-preview-content">
+            <h3>Menu Lucullus</h3>
+            <span class="menu-price">29,90€</span>
+            <p>Menu complet autour des produits de saison</p>
+            <button class="menu-toggle">Découvrir</button>
+
+            <div class="menu-details">
+              <h4>Entrées</h4>
+              <ul>
+                <li>Gravlax de betterave, émulsion crème balsamique citronnée vodka</li>
+                <li>Burrata, gaspacho poivron tomate et pesto verde</li>
+              </ul>
+
+              <h4>Plats</h4>
+              <ul>
+                <li>Agneau de 7h de Rodez en gigot, purée de pommes de terre</li>
+                <li>Dos de cabillaud croûté, beurre chorizo, aïoli blanco</li>
+              </ul>
+
+              <h4>Desserts</h4>
+              <ul>
+                <li>Fondant chocolat, crème de marron et chocolat crème salée</li>
+                <li>Granité melon-pastèque au pastis de Narbonne, fruits frais</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Menu Déjeuner -->
+        <article class="menu-preview-card">
+          <img src="images/menu-dejeuner.jpg" alt="Menu déjeuner Chez Lucullus">
+          <div class="menu-preview-content">
+            <h3>Menu Déjeuner</h3>
+            <span class="menu-price">24,90€</span>
+            <p>Entrée + plat + dessert</p>
+            <button class="menu-toggle">Découvrir</button>
+
+            <div class="menu-details">
+              <h4>Entrées</h4>
+              <ul>
+                <li>Carpaccio de bœuf traditionnel à l'italienne</li>
+                <li>Velouté de petits pois et courgettes, stracciatella</li>
+              </ul>
+
+              <h4>Plats</h4>
+              <ul>
+                <li>Bavette façon Wellington, sauce au porto, purée de pommes de terre</li>
+                <li>Filet de dorade en feuille de figuier, purée de carottes mascarpone</li>
+              </ul>
+
+              <h4>Desserts</h4>
+              <ul>
+                <li>Citron givré maison</li>
+                <li>Verrine mascarpone, framboise, spéculoos</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- RÉSERVATION -->
+    <section id="reservation" class="reservation">
+      <p class="section-label" style="justify-content: center; color: rgba(199,154,90,0.7);">Réservation</p>
+      <h2>Réservez votre table</h2>
+      <p>Pour réserver, contactez-nous directement par téléphone.</p>
+      <a href="tel:0617126560" class="btn">06 17 12 65 60</a>
+    </section>
+
+    <!-- CARTE / MAP -->
+    <section class="map-section">
+      <div class="map-text">
+        <p class="section-label">Nous trouver</p>
+        <h2>Sur les berges d'Agde</h2>
+        <p>À deux pas du canal du Midi, dans un cadre authentique et chaleureux.</p>
+        <div class="map-address">
+          <p>18 rue André Chassefières</p>
+          <p>34300 Agde</p>
+          <p style="margin-top: 14px;">Ouvert tous les jours — midi &amp; soir</p>
+        </div>
+      </div>
+
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps?q=18%20rue%20Andr%C3%A9%20Chassefi%C3%A8res%2034300%20Agde&output=embed"
+          width="100%"
+          height="100%"
+          style="border:0; min-height:420px;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="contact-item">
+        <h3>Adresse</h3>
+        <p>18 rue André Chassefières<br>34300 Agde</p>
+      </div>
+
+      <div class="contact-item">
+        <h3>Téléphone</h3>
+        <p><a href="tel:0617126560">06 17 12 65 60</a></p>
+      </div>
+
+      <div class="contact-item">
+        <h3>Email</h3>
+        <p><a href="mailto:chefjerome34@proton.me">chefjerome34@proton.me</a></p>
+      </div>
+
+      <div class="contact-item">
+        <h3>Horaires</h3>
+        <p>Ouvert tous les jours<br>Midi &amp; soir</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Chez Lucullus — Bistronomie méditerranéenne à Agde</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
